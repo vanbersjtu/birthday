@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>墨韵空间 · Calligraphy Realm</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              base: '#FDFDFD',
+              ink: '#161615',
+              accent: '#5751D5',
+            },
+            fontFamily: {
+              display: ['\"Playfair Display\"', 'serif'],
+              sans: ['\"Noto Sans SC\"', 'system-ui'],
+            },
+          },
+        },
+      };
+    </script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-xh6OeZf6RtZpmFNwC7QA9gJ3xPVNNGdFbJVascAq1WsCj2ekwll9kNmBwpaS7wIrZbEMEJQ2RhzPL86jURy7Yg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      body {
+        background-color: #fdfdfd;
+      }
+    </style>
+  </head>
+  <body class="font-sans text-ink">
+    <main>
+      <section
+        id="hero"
+        class="relative min-h-screen overflow-hidden flex items-center"
+      >
+        <div
+          class="pointer-events-none absolute inset-0"
+          data-parallax="0.12"
+          style="background: radial-gradient(circle at 20% 20%, rgba(87, 81, 213, 0.28), rgba(87, 81, 213, 0)), radial-gradient(circle at 80% 60%, rgba(22, 22, 21, 0.12), rgba(22, 22, 21, 0));"
+        ></div>
+        <div class="relative z-10 w-full">
+          <div class="mx-auto flex w-full max-w-6xl flex-col gap-24 px-6 py-24 lg:flex-row lg:items-center">
+            <div class="flex-1 space-y-10" data-animate="fade-up" data-animate-delay="0">
+              <p class="text-sm uppercase tracking-[0.4em] text-ink/70">
+                Aurora Tribute · 18 Rite of Passage
+              </p>
+              <h1
+                class="font-display text-5xl font-semibold leading-[1.05] text-ink md:text-7xl xl:text-[7.5rem]"
+              >
+                祝严可欣小朋友生日快乐
+              </h1>
+              <div class="space-y-6 text-lg text-ink/80 md:text-xl">
+                <p class="font-display text-3xl font-semibold text-accent">
+                  Happy your 18th!
+                </p>
+                <p>
+                  长大的瞬间值得更亮的光。我们用Aurora Gradient的涟漪，把最闪耀的生日心愿铺陈在屏幕上。
+                </p>
+                <p class="text-base text-ink/60">
+                  From whispered wishes to bold celebrations — every scroll unveils another layer of your milestone day.
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center gap-6">
+                <button
+                  class="rounded-full border border-ink bg-ink px-8 py-3 text-base font-medium text-[#FDFDFD] transition hover:bg-transparent hover:text-ink"
+                >
+                  开启成年旅程 · Begin
+                </button>
+                <div class="flex items-baseline gap-2">
+                  <span class="font-display text-5xl font-semibold text-accent">
+                    18
+                  </span>
+                  <span class="text-xs uppercase tracking-[0.3em] text-ink/50">
+                    Years of Brilliant Stories
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="flex-1" data-animate="fade-up" data-animate-delay="180">
+              <div
+                class="relative mx-auto max-w-md overflow-hidden rounded-[3rem] border border-ink/10 bg-white/80 p-6 shadow-[0_30px_80px_rgba(22,22,21,0.12)] backdrop-blur"
+                data-parallax="0.08"
+              >
+                <div class="absolute -left-10 top-12 hidden h-24 w-24 rounded-full border border-ink/15 lg:block"></div>
+                <div class="absolute -right-10 bottom-12 hidden h-32 w-32 rounded-full border border-accent/30 lg:block"></div>
+                <div class="relative overflow-hidden rounded-[2.5rem] border border-ink/10">
+                  <div class="absolute inset-0 bg-gradient-to-tr from-transparent via-white/15 to-white/0"></div>
+                  <img
+                    src="birthday.png"
+                    alt="十八岁生日当天的照片"
+                    class="relative block h-full w-full object-cover"
+                  />
+                  <div class="absolute bottom-6 left-6 rounded-full border border-white/40 bg-ink/70 px-5 py-2 text-xs uppercase tracking-[0.4em] text-white/80">
+                    Day Zero Snapshot
+                  </div>
+                </div>
+                <p class="mt-6 text-center text-sm uppercase tracking-[0.36em] text-ink/50">
+                  Scroll to unlock memories
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="wish" class="relative bg-base py-32">
+        <div class="absolute inset-0 bg-gradient-to-r from-white via-base to-white"></div>
+        <div class="relative mx-auto flex w-full max-w-6xl flex-col gap-16 px-6">
+          <div class="flex flex-col items-start gap-6 md:flex-row md:items-end md:justify-between">
+            <div data-animate="fade-up" data-animate-delay="0">
+              <p class="text-xs uppercase tracking-[0.4em] text-ink/40">
+                Special Wish Capsule
+              </p>
+              <h2 class="font-display text-4xl font-semibold text-ink md:text-5xl">
+                特别的愿望，要用特别的方式纪念
+              </h2>
+            </div>
+            <div class="max-w-md text-sm text-ink/60" data-animate="fade-up" data-animate-delay="120">
+              A fusion of handcrafted strokes and digital resonance — we archive the wish with luminous gradients and mindful data.
+            </div>
+          </div>
+          <div class="w-full" data-animate="fade-up" data-animate-delay="120">
+            <div
+              class="relative overflow-hidden rounded-[3rem] border border-accent/30 bg-white/85 p-6 shadow-[0_30px_80px_rgba(87,81,213,0.18)] backdrop-blur"
+              data-parallax="0.06"
+            >
+              <div class="absolute inset-0 bg-gradient-to-br from-accent/25 via-transparent to-white/0"></div>
+              <img
+                src="processed_image.png"
+                alt="生日献礼特别视觉"
+                class="relative block h-full w-full rounded-[2.5rem] object-cover"
+              />
+              <div class="absolute bottom-6 right-6 rounded-full border border-white/50 bg-ink/70 px-5 py-2 text-xs uppercase tracking-[0.4em] text-white/80">
+                Aurora Gift Frame
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.2/lib/anime.min.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const animatedNodes = document.querySelectorAll('[data-animate]');
+        const parallaxNodes = document.querySelectorAll('[data-parallax]');
+
+        animatedNodes.forEach((node) => {
+          node.style.opacity = '0';
+          node.style.transform = 'translateY(32px)';
+        });
+
+        const animateIn = (node) => {
+          const delay = Number(node.dataset.animateDelay || 0);
+          anime({
+            targets: node,
+            opacity: [0, 1],
+            translateY: ['32px', '0px'],
+            duration: 900,
+            delay,
+            easing: 'easeOutCubic',
+          });
+        };
+
+        const io = new IntersectionObserver(
+          (entries, observer) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                animateIn(entry.target);
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.25 }
+        );
+
+        animatedNodes.forEach((node) => io.observe(node));
+
+        if (parallaxNodes.length) {
+          const updateParallax = () => {
+            parallaxNodes.forEach((node) => {
+              const intensity = Number(node.dataset.parallax || 0.08);
+              const rect = node.getBoundingClientRect();
+              const viewportHeight = window.innerHeight || 1;
+              const progress = (rect.top - viewportHeight / 2) / viewportHeight;
+              const translate = Math.max(Math.min(progress * -80 * intensity, 40), -40);
+              node.style.transform = `translate3d(0, ${translate}px, 0)`;
+            });
+          };
+
+          let ticking = false;
+          const onScroll = () => {
+            if (!ticking) {
+              window.requestAnimationFrame(() => {
+                updateParallax();
+                ticking = false;
+              });
+              ticking = true;
+            }
+          };
+
+          updateParallax();
+          document.addEventListener('scroll', onScroll, { passive: true });
+        }
+
+      });
+    </script>
+  </body>
+</html>
